@@ -1,38 +1,45 @@
 # Quiz App
 
-## Descrição
-Este é uma aplicação de quiz com perguntas e respostas, sistema de pontuação e funcionalidade para habilitar e desativar o quiz.
+## Description
 
-## Imagens
-| Habilitado | Desabilitado |
+A quiz application featuring questions and answers, a scoring system and the ability to enable or disable the quiz.
+
+## Screenshots
+
+| Enabled | Disabled |
 |:-----------------------------------:|:--------------------------------------:|
-| ![Active](https://imgur.com/uDrWVMj.png) | ![Desactive](https://imgur.com/JmSdHXB.png) |
+| ![Enabled](https://imgur.com/uDrWVMj.png) | ![Disabled](https://imgur.com/JmSdHXB.png) |
 
-## Funcionalidades
-- Perguntas e respostas dinâmicas
-- Sistema de pontuação
-- Habilitar e desativar o quiz
+## Features
 
-## Instalação
-1. Clone o repositório:
+- Dynamic questions and answers
+- Scoring system
+- Ability to enable and disable the quiz
+
+## Installation
+
+1. Clone the repository:
     ```bash
-    git clone https://github.com/rodriaum/Quiz.git
+    git clone https://github.com/rodriaum/quiz-questions.git
     ```
-2. Navegue até o diretório do projeto:
+2. Navigate to the project directory:
     ```bash
-    cd Quiz
+    cd quiz-questions
     ```
-3. Abra o projeto no Visual Studio.
+3. Open the project in Visual Studio.
 
-## Uso
-1. Compile e execute o aplicativo no Visual Studio.
+## Usage
 
-## Licença
-Este projeto está licenciado sob a MIT License. Veja o arquivo [LICENSE](https://github.com/rodriaum/Quiz?tab=MIT-1-ov-file#MIT-1-ov-file) para mais detalhes.
+1. Build and run the application in Visual Studio.
 
-## Contribuição
-1. Faça um fork do projeto
-2. Crie uma nova branch (`git checkout -b feature/nova-funcionalidade`)
-3. Faça commit das suas alterações (`git commit -m 'Adiciona nova funcionalidade'`)
-4. Faça push para a branch (`git push origin feature/nova-funcionalidade`)
-5. Abra um Pull Request
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](https://github.com/rodriaum/quiz-questions?tab=MIT-1-ov-file#MIT-1-ov-file) file for details.
+
+## Contributing
+
+1. Fork the repository.
+2. Create a new branch (`git checkout -b feature/new-feature`).
+3. Commit your changes (`git commit -m 'Add new feature'`).
+4. Push to the branch (`git push origin feature/new-feature`).
+5. Open a pull request.
